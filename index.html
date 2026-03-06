@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mile High Forecast — Denver, CO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="header-inner">
+        <div class="city-badge">📍 Denver, Colorado</div>
+        <h1>Mile High Forecast</h1>
+        <p class="elevation">5,280 ft · 7-Day Outlook</p>
+      </div>
+    </header>
+
+    <main>
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Fetching your forecast...</p>
+      </div>
+      <div id="error" class="error hidden">
+        <p>⚠️ Couldn't load forecast. Please try again later.</p>
+      </div>
+      <div id="forecast" class="forecast-grid hidden"></div>
+    </main>
+
+    <footer>
+      <p>Powered by <a href="https://open-meteo.com" target="_blank">Open-Meteo</a> · Data updates hourly</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
